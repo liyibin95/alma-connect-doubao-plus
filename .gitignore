@@ -1,0 +1,22 @@
+# dependencies (the plugin itself uses Node builtins only)
+node_modules/
+package-lock.json
+
+# build output
+dist/
+*.js.map
+
+# logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local secrets and runtime state
+.env
+.env.*
+*.info
+*.logged-out

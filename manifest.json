@@ -1,0 +1,56 @@
+{
+  "id": "alma-connect-doubao-plus",
+  "name": "Connect Doubao",
+  "version": "1.0.0",
+  "description": "Use the locally signed-in Doubao CLI (doubao acp serve) as an Alma model provider. No API key, no web cookies.",
+  "author": "liyibin95",
+  "main": "main.ts",
+  "engines": {
+    "alma": ">=0.1.0"
+  },
+  "type": "provider",
+  "permissions": [
+    "providers:manage",
+    "notifications",
+    "process:spawn",
+    "filesystem:read",
+    "filesystem:write",
+    "network:localhost"
+  ],
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "providers": [
+      {
+        "id": "doubao",
+        "name": "Doubao (local CLI login)",
+        "authType": "none"
+      }
+    ],
+    "commands": [
+      {
+        "id": "status",
+        "title": "Doubao: connection status",
+        "category": "Doubao"
+      },
+      {
+        "id": "enableModels",
+        "title": "Doubao: fetch models and enable them in Alma",
+        "category": "Doubao"
+      },
+      {
+        "id": "resetSessions",
+        "title": "Doubao: forget remembered CLI sessions",
+        "category": "Doubao"
+      }
+    ]
+  },
+  "license": "MIT",
+  "keywords": [
+    "doubao",
+    "provider",
+    "acp",
+    "doubao-cli"
+  ]
+}
